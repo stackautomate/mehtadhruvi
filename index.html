@@ -3,13 +3,299 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Dhruvi Mehta</title>
+  <meta name="description" content="Meet Dhruvi Mehta, an 11-year-old puzzle inventor and creator of WORDSTROKES™, an original word puzzle adventure." />
+  <meta name="theme-color" content="#f8fafc">
+  <title>Dhruvi Mehta | WORDSTROKES™ Inventor</title>
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
-<body style="font-family: sans-serif; text-align: center; padding: 80px 20px; background: #0f172a; color: #f8fafc;">
-  <h1>Dhruvi Mehta</h1>
-  <p>Official website coming soon.</p>
-  <p>Contact: <a href="mailto:hello@mehtadhruvi.com" style="color: #38bdf8;">hello@mehtadhruvi.com</a></p>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Dhruvi Mehta home">
+        <span class="brand-mark"><img src="images/favicon.svg" alt="D Logo" width="38" height="38"></span>
+        <span>Dhruvi Mehta</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#wordstrokes"><span class="brand-word">WORDSTROKES™</span></a>
+        <a href="#how-to-play-build">How to Play</a>
+        <a href="#book">The Book</a>
+        <a class="nav-cta" href="#contact">Say Hello <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="hero-strokes" aria-hidden="true">
+        <span class="hero-mark mark-one" data-parallax="0.16">/</span>
+        <span class="hero-mark mark-two" data-parallax="0.32">|</span>
+        <span class="hero-mark mark-three" data-parallax="0.22">)</span>
+        <span class="hero-mark mark-four" data-parallax="0.42">—</span>
+        <span class="hero-mark mark-five" data-parallax="0.12">\</span>
+        <span class="hero-mark mark-six" data-parallax="0.28">/</span>
+        <span class="hero-mark mark-seven" data-parallax="0.38">|</span>
+      </div>
+      <div class="hero-layout">
+        <div class="hero-content" data-reveal>
+          <p class="eyebrow eyebrow-light"><span></span> An Innovative Way to Play with Words!</p>
+          <h1 id="hero-title">Dhruvi<br><span>Mehta</span></h1>
+          <p class="hero-role">11-Year-Old Creator &amp; Inventor of <strong class="brand-word">WORDSTROKES™</strong></p>
+          <div class="hero-actions">
+            <a class="button button-white" href="#wordstrokes"><span>About <span class="brand-word">WORDSTROKES™</span></span><span aria-hidden="true">↓</span></a>
+            <a class="button button-glass" href="#how-to-play-build">How to Play <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <article class="hero-puzzle-card" aria-labelledby="hero-puzzle-title">
+          <div class="puzzle-card-heading">
+            <span class="sample-badge">WORDSTROKES™ - Sample Puzzle</span>
+          </div>
+          <h2 class="puzzle-card-intro" id="hero-puzzle-title">Build the Word</h2>
+          <div class="mini-broken-word" aria-label="Broken letters: backslash, dash, V, I">
+            <span class="mini-tile">\</span>
+            <span class="mini-tile">-</span>
+            <span class="mini-tile">V</span>
+            <span class="mini-tile">I</span>
+          </div>
+          <div class="mini-shop">
+            <span class="mini-shop-label">Strokes Shop</span>
+            <div class="stroke-pills" aria-label="Four vertical strokes, one forward slash, one backslash, three horizontal strokes">
+              <span class="stroke-pill stroke-blue">| <small>x4</small></span>
+              <span class="stroke-pill stroke-red">/ <small>x1</small></span>
+              <span class="stroke-pill stroke-green">\ <small>x1</small></span>
+              <span class="stroke-pill stroke-orange">— <small>x3</small></span>
+            </div>
+          </div>
+          <p class="mini-clue"><span>Clue</span> Your Identity</p>
+          <div class="name-answer">
+            <div class="name-answer-heading">
+              <span class="name-answer-label">The Word Is</span>
+              <button class="name-answer-hide" type="button" aria-controls="name-answer-svg" aria-expanded="false" hidden>Hide</button>
+            </div>
+            <div class="name-answer-display">
+              <svg class="name-answer-svg" id="name-answer-svg" viewBox="0 0 400 100" role="img" aria-label="The word is NAME, built with color-coded strokes" aria-hidden="true">
+                <g class="name-blue">
+                  <path d="M16 17v66M58 17v66M214 17v66M270 17v66"></path>
+                </g>
+                <g class="name-black">
+                  <path d="M16 17 58 83M124 56H166M214 17l28 66 28-66M306 17v66"></path>
+                </g>
+                <g class="name-red"><path d="m110 83 35-66"></path></g>
+                <g class="name-green"><path d="m145 17 35 66"></path></g>
+                <g class="name-orange"><path d="M306 17h70M306 50h53M306 83h70"></path></g>
+              </svg>
+              <button class="name-answer-reveal" type="button" aria-controls="name-answer-svg" aria-expanded="false">Reveal Answer</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about" aria-labelledby="about-title">
+      <span class="section-glyph glyph-about" data-parallax="0.14" aria-hidden="true">(</span>
+      <div class="section-inner">
+        <div class="about-grid">
+          <div class="portrait-column" data-reveal>
+            <div class="portrait-frame">
+              <div class="portrait-inner"><img src="images/dhruvimehtaphoto.png" alt="Dhruvi Mehta, young puzzle inventor" width="640" height="760" loading="lazy"></div>
+            </div>
+          </div>
+          <div class="about-copy" data-reveal>
+            <p class="eyebrow"><span></span> Meet the inventor</p>
+            <h2 id="about-title">Big ideas.<br><em>Little strokes.</em></h2>
+            <p>Just like any other 11-year-old, Dhruvi Mehta, from India, loves watching her favorite cartoon movies, riding bikes with friends, and reading her favorite book, Diary of a Wimpy Kid. Between schoolwork, playing badminton, strategizing checkmates on the chessboard, and solving Sudoku, she also has a special passion: cracking codes, untangling logic loops, and solving mysteries!
+Her puzzle journey began at age 6, when she started tackling tricky brain-teasers just for the fun of it—a love for problem-solving that also led her to win an Olympiad medal and top honors in logical reasoning.</p>
+            <p>One afternoon, while doodling letters in her notebook, Dhruvi noticed something fascinating: every uppercase letter is built from simple straight lines and curves. What if you erased half the lines and challenged someone to rebuild the secret word using clues and strokes? She spent weeks testing new designs on her family and friends-and that playful notebook experiment became <span class="brand-word">WORDSTROKES™</span>!</p>
+          </div>
+        </div>
+        <div class="highlight-list" data-reveal aria-label="Dhruvi's interests and achievements">
+          <span class="highlight"><span aria-hidden="true">✳</span> Olympiad Medalist</span>
+          <span class="highlight"><span aria-hidden="true">✳</span> Top Honors in Logical Reasoning</span>
+          <span class="highlight"><span aria-hidden="true">♟</span> Chess &amp; Badminton Player</span>
+        </div>
+        <div class="about-actions" data-reveal>
+          <a class="button button-primary" href="#wordstrokes"><span>About <span class="brand-word">WORDSTROKES™</span></span><span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#how-to-play-build">How to Play <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="invention section-pad" id="wordstrokes" aria-labelledby="wordstrokes-title">
+      <div class="section-inner">
+        <div class="section-heading centered" data-reveal>
+          <p class="eyebrow"><span></span><span>About <span class="brand-word">WORDSTROKES™</span></span></p>
+          <h2 id="wordstrokes-title">Connect the Strokes. Discover the Word!</em></h2>
+          <p><span class="brand-word">WORDSTROKES™</span> is a visual word puzzle: spot the missing strokes, and bring a word to life.</p>
+        </div>
+        <div class="steps" data-reveal>
+          <article class="step"><span class="step-number">01</span><div class="step-icon broken-icon" aria-hidden="true"><span></span><i></i></div><h3>Spot the Broken Letters</h3><p>Examine letters missing key straight or curved strokes.</p></article>
+          <article class="step"><span class="step-number">02</span><div class="step-icon shop-icon" aria-hidden="true"><i></i><i></i><i></i></div><h3>Visit the Strokes Shop</h3><p>Pick the exact detached strokes and check the multiplier count (<code>x1</code>, <code>x2</code>, <code>x3</code>).</p></article>
+          <article class="step"><span class="step-number">03</span><div class="step-icon clue-icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M18 34h12m-10 5h8m-4-36a13 13 0 0 0-8 23c1.4 1.1 2.3 2.7 2.6 4h10.8c.3-1.3 1.2-2.9 2.6-4A13 13 0 0 0 24 3Z"></path><path d="m21 19 3-4 3 4m-3-4v9"></path><circle cx="37" cy="36" r="6"></circle><path d="m41.5 40.5 4 4"></path></svg></div><h3>Read the Clue</h3><p>Use the puzzle clue to narrow down the mystery word—or skip it for an extra challenge!</p></article>
+          <article class="step"><span class="step-number">04</span><div class="step-icon unlock-icon" aria-hidden="true">ABC</div><h3>Unlock the Word</h3><p>Place each missing stroke in its exact direction to reveal the hidden word.</p></article>
+        </div>
+        <div class="wordstrokes-actions" data-reveal>
+          <a class="button button-primary" href="#how-to-play-build">How to Play <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="play-build section-pad" id="how-to-play-build" aria-labelledby="play-build-title">
+      <div class="section-inner">
+        <div class="play-build-section">
+          <h2 id="play-build-title">How to Play &amp; Build</h2>
+          <section class="worked-example" aria-labelledby="worked-example-title">
+            <div class="worked-example-heading">
+              <p class="eyebrow"><span></span> See the strokes in action</p>
+              <h3 id="worked-example-title">Example: <span>NAME</span></h3>
+            </div>
+            <p class="example-clue"><span>Clue</span> Your Identity</p>
+            <div class="example-stages">
+              <article class="example-stage">
+                <span class="stage-label">Build the Word</span>
+                <div class="example-letter-tiles broken-letter-tiles" role="img" aria-label="Broken letters: backslash, dash, V, I">
+                  <span class="example-letter-tile"><svg class="broken-letter-svg" viewBox="0 0 36 48" width="36" height="48" aria-hidden="true" focusable="false"><path d="M4 4 32 44"></path></svg></span>
+                  <span class="example-letter-tile"><svg class="broken-letter-svg" viewBox="0 0 36 48" width="36" height="48" aria-hidden="true" focusable="false"><path d="M4 24h28"></path></svg></span>
+                  <span class="example-letter-tile"><svg class="broken-letter-svg" viewBox="0 0 36 48" width="36" height="48" aria-hidden="true" focusable="false"><path d="M4 4 18 44 32 4"></path></svg></span>
+                  <span class="example-letter-tile"><svg class="broken-letter-svg" viewBox="0 0 36 48" width="36" height="48" aria-hidden="true" focusable="false"><path d="M18 4v40"></path></svg></span>
+                </div>
+                <span class="stage-caption">Find which stroke is missing in each letter</span>
+              </article>
+              <span class="stage-arrow" aria-hidden="true">→</span>
+              <article class="example-stage">
+                <span class="stage-label">Strokes Shop</span>
+                <div class="added-strokes" aria-label="Add the blue vertical, red forward slash, green backslash, and orange horizontal strokes">
+                  <span class="stroke-pill stroke-blue">| <small>x4</small></span>
+                  <span class="stroke-pill stroke-red">/ <small>x1</small></span>
+                  <span class="stroke-pill stroke-green">\ <small>x1</small></span>
+                  <span class="stroke-pill stroke-orange">— <small>x3</small></span>
+                </div>
+                <span class="stage-caption">Use every piece in the shop</span>
+              </article>
+              <span class="stage-arrow" aria-hidden="true">→</span>
+              <article class="example-stage solved-stage">
+                <span class="stage-label">The Word Is</span>
+                <div class="example-letter-tiles solved-letter-tiles" role="img" aria-label="Solved word: NAME">
+                  <span class="example-letter-tile"><svg class="solved-letter-svg" viewBox="0 0 36 48" width="36" height="48" aria-hidden="true" focusable="false"><g class="letter-blue"><path d="M4 4v40M32 4v40"></path></g><g class="letter-black"><path d="M4 4 32 44"></path></g></svg></span>
+                  <span class="example-letter-tile"><svg class="solved-letter-svg" viewBox="0 0 36 48" width="36" height="48" aria-hidden="true" focusable="false"><g class="letter-red"><path d="M4 44 18 4"></path></g><g class="letter-black"><path d="M11 26h14"></path></g><g class="letter-green"><path d="M18 4 32 44"></path></g></svg></span>
+                  <span class="example-letter-tile"><svg class="solved-letter-svg" viewBox="0 0 36 48" width="36" height="48" aria-hidden="true" focusable="false"><g class="letter-blue"><path d="M4 4v40M32 4v40"></path></g><g class="letter-black"><path d="M4 4 18 44 32 4"></path></g></svg></span>
+                  <span class="example-letter-tile"><svg class="solved-letter-svg" viewBox="0 0 36 48" width="36" height="48" aria-hidden="true" focusable="false"><g class="letter-black"><path d="M4 4v40"></path></g><g class="letter-orange"><path d="M4 4h28M4 24h21M4 44h28"></path></g></svg></span>
+                </div>
+                <span class="stage-caption">The clue reveals the word</span>
+              </article>
+            </div>
+          </section>
+
+          <div class="guide-cards">
+            <article class="guide-card build-card">
+              <p class="guide-kicker">Your three-step guide</p>
+              <h3>How to Build the Word</h3>
+              <ol class="build-checklist">
+                <li><span>1</span><p>Spot the missing pieces in the broken letters <strong>\ &nbsp; — &nbsp; V &nbsp; I</strong>.</p></li>
+                <li><span>2</span><p>Pick strokes from the <strong>Strokes Shop</strong>—the small number (<strong>x1</strong>, <strong>x2</strong>, <strong>x3</strong>) tells you how many times to use each stroke.</p></li>
+                <li><span>3</span><p>Check the <strong>Clue</strong> (“Your Identity”) and write the completed word: <strong class="answer-highlight">NAME</strong>.</p></li>
+              </ol>
+            </article>
+            <article class="guide-card rules-card">
+              <p class="guide-kicker">Play fair. Think freely.</p>
+              <h3>Golden Rules &amp; Challenge</h3>
+              <ul class="rules-list">
+                <li><span class="rule-stroke rule-blue">|</span><span>Use each stroke in the <strong>exact direction</strong> shown (<b>|</b>, <b>/</b>, <b>\</b>, <b>—</b>, <b>)</b>).</span></li>
+                <li><span class="rule-stroke rule-red">/</span><span>Strokes can be shortened to fit a letter, like the middle bar in <strong>A</strong> or a leg in <strong>R</strong>.</span></li>
+                <li><span class="rule-stroke rule-green">\</span><span>Use <strong>every supplied stroke</strong> the exact number of times shown—zero pieces left over.</span></li>
+              </ul>
+              <p class="brain-challenge"><span aria-hidden="true">✦</span><strong>Super-Brain Challenge:</strong> Try solving the puzzle without looking at the clue first!</p>
+            </article>
+          </div>
+
+          <div class="page-preview">
+            <div class="page-preview-copy">
+              <p class="guide-kicker">Want to zoom in?</p>
+              <h3>View Original Book Pages</h3>
+              <p>Take a closer look at the printed puzzle and build instructions.</p>
+            </div>
+            <div class="page-preview-buttons">
+              <button class="page-preview-button" type="button" data-lightbox-src="images/wordstrokessample.png" data-lightbox-alt="Original sample WORDSTROKES™ puzzle page">
+                <img src="images/wordstrokessample.png" alt="" loading="lazy"><span>Sample Puzzle</span><b aria-hidden="true">↗</b>
+              </button>
+              <button class="page-preview-button" type="button" data-lightbox-src="images/WordStrokes-HowtoBuild.png" data-lightbox-alt="Original WORDSTROKES™ how-to-build page">
+                <img src="images/WordStrokes-HowtoBuild.png" alt="" loading="lazy"><span>How to Build</span><b aria-hidden="true">↗</b>
+              </button>
+            </div>
+          </div>
+          <div class="explore-book-action">
+            <a class="button button-primary" href="#book">Explore the Book <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="book section-pad" id="book" aria-labelledby="book-title">
+      <span class="section-glyph glyph-book" data-parallax="0.12" aria-hidden="true">—</span>
+      <div class="section-inner book-grid">
+        <div class="book-art-wrap" data-reveal>
+          <div class="book-covers-pair" aria-label="Front and back covers of WORDSTROKES™ Puzzle Book: Volume-1">
+            <figure class="book-cover-card">
+              <img src="images/book-front-cover.png" alt="WORDSTROKES™ Puzzle Book: Volume-1 Front Cover" loading="lazy">
+              <figcaption>Front Cover</figcaption>
+            </figure>
+            <figure class="book-cover-card">
+              <img src="images/book-back-cover.png" alt="WORDSTROKES™ Puzzle Book: Volume-1 Back Cover" loading="lazy">
+              <figcaption>Back Cover</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="book-copy" data-reveal>
+          <p class="eyebrow"><span></span> The first collection</p>
+          <h2 id="book-title"><span class="brand-word">WORDSTROKES™</span> Puzzle Book: Volume-1</h2>
+          <p class="publisher-line">Published by <a href="https://ipublisho.com" target="_blank" rel="noopener noreferrer">iPublisho <span aria-hidden="true">↗</span></a></p>
+          <ul class="book-features">
+            <li><span aria-hidden="true">✳</span><span>Progressive levels, from Beginner to Expert</span></li>
+            <li><span aria-hidden="true">✳</span><span>Screen-free logic fun for kids and families</span></li>
+            <li><span aria-hidden="true">✳</span><span>Boosts vocabulary, word-building power, spatial skills</span></li>
+            <li><span aria-hidden="true">✳</span><span>Complete visual clues and answers included</span></li>
+          </ul>
+          <!-- TODO: Replace href with live Amazon KDP listing URL before launch -->
+          <a class="button button-primary" href="#" target="_blank" rel="noopener noreferrer">Get It on Amazon ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="contact-mark mark-left" aria-hidden="true">/</div><div class="contact-mark mark-right" aria-hidden="true">)</div>
+      <div class="contact-content" data-reveal>
+        <p class="eyebrow"><span></span> We'd love to hear from you</p>
+        <h2 id="contact-title">Say hello to <em>Dhruvi.</em></h2>
+        <p class="contact-intro">Have feedback on <span class="brand-word">WORDSTROKES™</span>, a puzzle idea, or a media inquiry? Reach out below!</p>
+        <div class="email-actions">
+          <a class="email-link" href="mailto:hello@mehtadhruvi.com"><span class="email-icon" aria-hidden="true">@</span>hello@mehtadhruvi.com</a>
+          <button class="copy-button" type="button" data-copy-email="hello@mehtadhruvi.com"><span class="copy-icon" aria-hidden="true">▢</span> Copy Email<span class="copy-tooltip" role="status">Copied!</span></button>
+        </div>
+        <p class="safety-note"><span aria-hidden="true">●</span> For safety, this website and inbox (hello@mehtadhruvi.com) are managed by Dhruvi's parents.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">Dhruvi Mehta<span>®</span></a>
+    <p>© 2026 Dhruvi Mehta. <span class="brand-word">WORDSTROKES™</span> is an original puzzle concept invented by Dhruvi Mehta. Published by iPublisho.</p>
+    <a class="back-top" href="#top" aria-label="Back to top">↑</a>
+  </footer>
+  <dialog class="page-lightbox" aria-label="Original book page preview">
+    <div class="lightbox-toolbar">
+      <p class="lightbox-caption"></p>
+      <button class="lightbox-close" type="button" aria-label="Close preview">Close <span aria-hidden="true">×</span></button>
+    </div>
+    <img class="lightbox-image" alt="">
+  </dialog>
 </body>
 </html>
